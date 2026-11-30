@@ -1,4 +1,80 @@
-import { Header } from "./components/header";
+import './App.css';
+
+function Card({ nev, cim, ertekeles, ar, leiras }) {
+  return (
+    <div className="card">
+      <h2>{nev}</h2>
+      <p>{cim}</p>
+      <p>{leiras}</p>
+      <p>Értékelés: {ertekeles} / 5</p>
+      <p>Ár: {ar} Ft</p>
+    </div>
+  );
+}
+function App() {
+  return (
+    <main>
+      <h1>Termékek</h1>
+      <Card
+        nev="Vezeték nélküli fejhallgató"
+        cim="Tiszta hangzás minden napra"
+        ertekeles="4,8"
+        ar="24 990"
+        leiras="Kényelmes fejhallgató zenehallgatáshoz és hívásokhoz."
+      />
+      <Card
+        nev="Rozsdamentes kulacs"
+        cim="Hidratálás útközben"
+        ertekeles="4,6"
+        ar="6 990"
+        leiras="Tartós, újratölthető kulacs mindennapi használatra."
+      />
+      <Card
+        nev="Asztali LED-lámpa"
+        cim="Állítható fény tanuláshoz"
+        ertekeles="4,9"
+        ar="11 990"
+        leiras="Kompakt lámpa állítható fényerővel és színhőmérséklettel."
+      />
+    </main>
+  );
+}
+export default App
+
+
+
+/*function Student({ name, className, profession }) {
+  return(
+    <>
+      <h2>{name}</h2>
+      <h3>{className}</h3>
+      <p>{profession}</p>
+    </>
+  );
+}
+
+function StudentList() {
+  return(
+    <>
+      <Student name="Kovács Anna" className="student" profession="Szoftverfejlesztő és -tesztelő" />
+      <Student name="Nagy Péter" className="student" profession="Rendszerüzemeltető" />
+      <Student name="Szabó Eszter" className="student" profession="Webfejlesztő" />
+    </>
+  );
+}
+
+function App(){
+  return(
+    <>
+      <StudentList />
+    </>
+  );
+}
+export default App*/
+
+
+
+/*import { Header } from "./components/header";
 import { ProfileCard } from "./components/header";
 import { Footer } from "./components/footer";
 import { StudentList } from "./components/studentList";
@@ -13,7 +89,7 @@ function App(){
     </>
   );
 }
-export default App
+export default App*/
 
 
 /* function Header() {
