@@ -1,0 +1,47 @@
+body {
+  background: #eef4f8;
+  font-family: Arial, sans-serif;
+}
+
+.fejlec,
+.lablec {
+  background-color: #285a75;
+  color: #fff;
+  padding: 12px;
+}
+
+h2 {
+  color: #285a75;
+}
+
+.student-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 16px;
+}
+
+.studentcard {
+  box-sizing: border-box;
+  padding: 20px;
+  border: 1px solid #cddae3;
+  border-radius: 6px;
+  background: #fff;
+  color: #40515c;
+  text-align: left;
+}
+
+.studentcard hr {
+  border: 0;
+  border-top: 1px solid #dde7ec;
+  margin-top: 16px;
+}
+
+.coursecard {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #dceaf2;
+  border: 1px solid #b9ccd8;
+  border-radius: 6px;
+}
